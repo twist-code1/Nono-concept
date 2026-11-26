@@ -55,4 +55,4 @@ A modern commercial web concept and landing platform designed for the Yerevan-ba
 
 ---
 
-> ❗ **Note:** This project is a **non-commercial concept / design study** created for portfolio purposes only. It is not affiliated with or used by any official commercial entity.
+> ❗ **Note:** This project is a **NON-COMMERCIAL concept / design study** created for portfolio purposes only. It is not affiliated with or used by any official commercial entity.
